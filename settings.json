@@ -1,0 +1,112 @@
+{
+  "expo": {
+    "name": "AMMaCare Pregnancy Companion",
+    "slug": "ammacare-pregnancy-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FF9A8B"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ammacare.pregnancy",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "NSRemindersUsageDescription": "This app uses reminders to notify you about medications and appointments.",
+        "NSHealthShareUsageDescription": "This app uses HealthKit to track your pregnancy health metrics.",
+        "NSHealthUpdateUsageDescription": "This app uses HealthKit to update your pregnancy health metrics.",
+        "NSCalendarsUsageDescription": "This app uses calendars to schedule your appointments and reminders.",
+        "NSMotionUsageDescription": "This app uses motion data to track physical activity during pregnancy."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF9A8B"
+      },
+      "package": "com.ammacare.pregnancy",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.USE_FULL_SCREEN_INTENT",
+        "android.permission.ACTIVITY_RECOGNITION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#FF6A88",
+          "sounds": ["./assets/notification-sound.wav"]
+        }
+      ],
+      [
+        "expo-health",
+        {
+          "isClinicalDataEnabled": false,
+          "healthSharePermission": "Allow AMMaCare to read your health data to provide personalized pregnancy guidance.",
+          "healthUpdatePermission": "Allow AMMaCare to update your health data to track your pregnancy progress."
+        }
+      ],
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Allow AMMaCare to access your calendars to schedule appointments and reminders."
+        }
+      ],
+      [
+        "expo-localization"
+      ],
+      [
+        "expo-sensors"
+      ],
+      [
+        "expo-secure-store"
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id-here"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/your-project-id-here"
+    },
+    "notification": {
+      "icon": "./assets/notification-icon.png",
+      "color": "#FF6A88",
+      "iosDisplayInForeground": true,
+      "androidMode": "default"
+    },
+    "androidNavigationBar": {
+      "backgroundColor": "#FF9A8B",
+      "barStyle": "light-content"
+    },
+    "ios": {
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "experiments": {
+      "tsconfigPaths": true
+    }
+  }
+}
